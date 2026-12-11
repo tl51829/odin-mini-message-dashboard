@@ -1,0 +1,16 @@
+<!-- index.ejs -->
+<html>
+    <head>
+        <title>Mini Message Dashboard</title>
+    </head>
+    <body>
+        <main>
+            <% messages.forEach((message) => { %>
+                <div>
+                    <p><%= message.added %></p>
+                    <p><%= message.user %>: <%= message.text %></p>
+                </div>
+            <% }); %>
+        </main>
+    </body>
+</html>
