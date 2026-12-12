@@ -11,6 +11,7 @@
                     <div>
                         <p><%= message.added %></p>
                         <p><%= message.user %>: <%= message.text %></p>
+                        <button><a href="/messages/<%= message.id %>" target="_blank">More Details</a></button>
                     </div>
                 <% }); %>
             </div>
