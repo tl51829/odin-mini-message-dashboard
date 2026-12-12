@@ -5,12 +5,15 @@
     </head>
     <body>
         <main>
-            <% messages.forEach((message) => { %>
-                <div>
-                    <p><%= message.added %></p>
-                    <p><%= message.user %>: <%= message.text %></p>
-                </div>
-            <% }); %>
+            <h1>Messages</h1>
+            <div>
+                <% messages.forEach((message) => { %>
+                    <div>
+                        <p><%= message.added %></p>
+                        <p><%= message.user %>: <%= message.text %></p>
+                    </div>
+                <% }); %>
+            </div>
             <button><a href="/new">Add New Message</a></button>
         </main>
     </body>
