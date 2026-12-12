@@ -1,0 +1,22 @@
+<!-- form.ejs -->
+<html>
+    <head>
+        <title>New Message Form</title>
+    </head>
+    <body>
+        <main>
+            <h1>New Message Form</h1>
+            <form method="POST" action="/new">
+                <div>
+                    <label for="messageUser">Username</label>
+                    <input type="text" id="messageUser" name="messageUser">
+                </div>
+                <div>
+                    <label for="messageText">Message Text</label>
+                    <input type="text" id="messageText" name="messageText">
+                </div>  
+                <button type="submit">Submit</button>
+            </form>
+        </main>
+    </body>
+</html>

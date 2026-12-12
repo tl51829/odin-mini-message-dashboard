@@ -14,6 +14,9 @@ app.set("view engine", "ejs");
 // Assets
 app.use(express.static(path.join(__dirname, "public")));
 
+// Allow Parsing of Forms
+app.use(express.urlencoded({ extended: true }));
+
 // Routes
 app.use("/", indexRouter);
 app.use("/new", newMessagesRouter);
